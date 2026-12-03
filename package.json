@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "node --env-file=.env.local --import tsx --watch src/index.ts",
     "build": "prisma generate && tsc",
+    "postinstall": "prisma generate",
     "start": "node dist/index.js",
     "db:generate": "prisma generate",
     "db:push": "dotenv -e .env.local -- prisma db push",
