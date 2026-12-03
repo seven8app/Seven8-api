@@ -1,14 +1,29 @@
 # Changelog
 
+## [0.2.0] - 2026-12-03
+
+### Added
+- Autenticação JWT: signup, login, refresh token e logout
+- Hash de senha com Argon2
+- CRUD completo de coreografias por usuário autenticado
+- Upload de música, vídeo e documento via Cloudinary (`POST /coreografias/:id/musica|video|documento`)
+- Geração de link público por coreografia (`POST /coreografias/:id/link`)
+- Endpoint público `GET /links/:linkId` para a vista da aluna
+- Schema Prisma: `Usuario`, `RefreshToken`, `Coreografia`
+- Validação e documentação automática com Zod + `fastify-type-provider-zod`
+- Plugin `autenticar` via decorator do Fastify — reutilizado em todas as rotas protegidas
+
+---
+
 ## [0.1.1] - 2026-12-03
 
 ### Added
 - `@fastify/swagger` e `@fastify/swagger-ui` — documentação disponível em `/docs`
-- Rota `/health` com schema documentado
+- Rota `/health` com schema Zod documentado
 
 ### Fixed
 - `prisma generate` adicionado ao `build` script — corrige erro de tipo `PrismaClient` no build da Vercel
-- `url = env("DATABASE_URL")` adicionado ao datasource do schema Prisma
+- `url` removido do `datasource` no `schema.prisma` — Prisma 7 exige que a URL fique em `prisma.config.ts`
 
 ---
 
