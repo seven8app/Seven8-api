@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.2.1] - 2026-12-03
+
+### Fixed
+- `api/index.ts` criado — handler serverless para Vercel; reutiliza a instância Fastify entre warm starts
+- `vercel.json` criado — roteia todas as requisições para `api/index.ts`
+- `src/app.ts` extraído — `buildApp()` separa configuração do `listen()`, compartilhado entre dev e serverless
+- `tsconfig.json`: `rootDir` ajustado para `.` e `api/` incluído no `include`
+- `.claude/`, `.agents/`, `.windsurf/` e `skills-lock.json` adicionados ao `.gitignore`
+
+---
+
 ## [0.2.0] - 2026-12-03
 
 ### Added

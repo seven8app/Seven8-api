@@ -71,7 +71,9 @@ FRONTEND_URL=http://localhost:3001
 
 ## Deploy (Vercel)
 
-Configure as variáveis de ambiente no painel da Vercel (**Settings → Environment Variables**) com os mesmos valores do `.env.local`:
+O `vercel.json` já roteia todas as requisições para `api/index.ts`, que inicializa o app Fastify como função serverless e reutiliza a instância entre warm starts.
+
+Configure as variáveis de ambiente no painel da Vercel (**Settings → Environment Variables**):
 
 - `DATABASE_URL`
 - `DATABASE_URL_UNPOOLED`
