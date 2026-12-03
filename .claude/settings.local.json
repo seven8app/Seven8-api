@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git push *)",
+      "Bash(gh auth *)",
+      "Bash(Get-Command gh *)",
+      "Bash(Select-Object -ExpandProperty Source)",
+      "PowerShell(Get-Command *)",
+      "Bash(git config *)",
+      "Bash(pnpm add *)",
+      "Bash(pnpm install *)",
+      "Bash(gh api *)",
+      "Bash(python3 -c \"import sys,json; [print\\(f['path']\\) for f in json.load\\(sys.stdin\\)['tree'] if f['type']=='blob']\")",
+      "Bash(node -e \"const d=require\\('fs'\\).readFileSync\\(0,'utf8'\\); JSON.parse\\(d\\).tree.filter\\(f=>f.type==='blob'\\).forEach\\(f=>console.log\\(f.path\\)\\)\")",
+      "PowerShell($r = Invoke-RestMethod \"https://api.github.com/repos/AntonioAlvesUX/coreo/git/trees/f06724c?recursive=1\"; $r.tree | Where-Object { $_.type -eq \"blob\" } | Select-Object -ExpandProperty path)",
+      "WebFetch(domain:github.com)",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)",
+      "Bash(git clone *)",
+      "Read(//d/joao_/Documents/Seven8/coreo/docs-backend/**)",
+      "Read(//d/joao_/Documents/Seven8/coreo/src/**)",
+      "Bash(pnpm approve-builds *)",
+      "Bash(dotenv -e .env.local -- prisma generate)",
+      "Bash(npx tsc *)",
+      "Bash(node_modules/.bin/dotenv -e .env.local -- node_modules/.bin/prisma generate)",
+      "Bash(node_modules/.bin/tsc --noEmit)",
+      "Bash(node_modules/.bin/dotenv -e .env.local -- node_modules/.bin/prisma db push)",
+      "Bash(node_modules/.bin/dotenv -e .env.local -- node --import tsx src/index.ts)",
+      "Bash(curl -s http://localhost:1234/health)",
+      "Bash(curl -s http://localhost:1234/docs/json)",
+      "Bash(node -e \"const d=require\\('fs'\\).readFileSync\\(0,'utf8'\\); const j=JSON.parse\\(d\\); console.log\\('Rotas:', Object.keys\\(j.paths\\).join\\(', '\\)\\)\")",
+      "Bash(git reset *)",
+      "Bash(node *)"
+    ]
+  }
+}
