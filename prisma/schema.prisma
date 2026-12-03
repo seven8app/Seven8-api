@@ -4,5 +4,39 @@ generator client {
 
 datasource db {
   provider = "postgresql"
-  url      = env("DATABASE_URL")
+}
+
+model Usuario {
+  id           String        @id @default(cuid())
+  email        String        @unique
+  senha        String
+  nome         String
+  criadoEm    DateTime      @default(now())
+  coreografias Coreografia[]
+  tokens       RefreshToken[]
+}
+
+model RefreshToken {
+  id        String   @id @default(cuid())
+  token     String   @unique
+  usuarioId String
+  usuario   Usuario  @relation(fields: [usuarioId], references: [id], onDelete: Cascade)
+  expiraEm  DateTime
+  criadoEm  DateTime @default(now())
+}
+
+model Coreografia {
+  id           String   @id @default(cuid())
+  usuarioId    String
+  usuario      Usuario  @relation(fields: [usuarioId], references: [id], onDelete: Cascade)
+  nome         String
+  local        String   @default("")
+  turma        String   @default("")
+  coreoJson    String
+  musicaUrl    String?
+  videoUrl     String?
+  documentoUrl String?
+  linkId       String?  @unique
+  criadaEm    DateTime @default(now())
+  mexidaEm    DateTime @updatedAt
 }
