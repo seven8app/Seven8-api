@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.2] - 2026-12-03
+
+### Fixed
+- `vercel.json`: removido `buildCommand: "prisma generate"` — o `postinstall` já executa o generate; o `buildCommand` falhava com exit 127 porque `prisma` não está no PATH da shell do Vercel
+
+---
+
 ## [0.2.1] - 2026-12-03
 
 ### Fixed
