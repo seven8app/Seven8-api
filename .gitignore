@@ -3,3 +3,9 @@ dist/
 .env
 .env.local
 .neon
+
+# Editores e ferramentas locais
+.claude/
+.agents/
+.windsurf/
+skills-lock.json
