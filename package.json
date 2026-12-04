@@ -40,6 +40,9 @@
     "typescript": "^7.0.2"
   },
   "pnpm": {
+    "overrides": {
+      "content-disposition": "0.5.4"
+    },
     "onlyBuiltDependencies": [
       "@prisma/engines",
       "argon2",
