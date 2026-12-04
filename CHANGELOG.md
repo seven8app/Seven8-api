@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.3] - 2026-12-04
+
+### Fixed
+- `pnpm.overrides`: `content-disposition` fixado em `0.5.4` — `@fastify/static@10` usa `require()` para carregá-lo, mas a v3 é ESM-only, causando `ERR_REQUIRE_ESM` no runtime do Vercel
+- `api/index.ts`: removido campo `detalhe` do response de erro (evita leak de stack trace em produção); `console.error` mantido para logs internos do Vercel
+
+---
+
 ## [0.2.2] - 2026-12-03
 
 ### Fixed

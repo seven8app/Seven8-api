@@ -18,7 +18,7 @@ export default async function handler(req: IncomingMessage, res: ServerResponse)
   } catch (err) {
     console.error('[seven8] falha ao inicializar app:', err)
     res.writeHead(500, { 'Content-Type': 'application/json' })
-    res.end(JSON.stringify({ erro: 'Erro interno do servidor', detalhe: String(err) }))
+    res.end(JSON.stringify({ erro: 'Erro interno do servidor' }))
     app = null
   }
 }
