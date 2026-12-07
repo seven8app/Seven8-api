@@ -11,6 +11,7 @@ API backend da plataforma **Seven8** — app de coreografia para professoras de 
 | Papel | Nome |
 |---|---|
 | Desenvolvimento | João Paulo Pugialli da Silva Souza |
+| UX/UI | Antônio Alves |
 
 ---
 
