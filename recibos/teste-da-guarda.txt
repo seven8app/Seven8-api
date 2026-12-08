@@ -1,14 +1,14 @@
-✔ criar com o id do editor (nunca subiu: base null) e repetir não duplica (642.0375ms)
-✔ atualizar em cima da versão certa grava, e a data anda (472.7632ms)
-✔ gravar em cima de versão velha é recusado, e a resposta traz a versão da conta (621.7108ms)
-✔ a base nula com outra versão na conta também é conflito (não grava por cima) (156.1665ms)
-✔ dois aparelhos gravando no mesmo instante, em cima da mesma versão: só um passa (625.4343ms)
-✔ o PATCH de antes continua (sem base grava; com base velha recusa) (1240.1637ms)
-✔ o id de outra conta não é gravado nem lido (310.7986ms)
-✔ a música: a Api assina, o arquivo vai direto ao Cloudinary, e só um endereço desta conta é gravado (2774.0017ms)
+✔ criar com o id do editor (nunca subiu: base null) e repetir não duplica (581.8142ms)
+✔ atualizar em cima da versão certa grava, e a data anda (431.2961ms)
+✔ gravar em cima de versão velha é recusado, e a resposta traz a versão da conta (572.4047ms)
+✔ a base nula com outra versão na conta também é conflito (não grava por cima) (143.3382ms)
+✔ dois aparelhos gravando no mesmo instante, em cima da mesma versão: só um passa (570.0452ms)
+✔ o PATCH de antes continua (sem base grava; com base velha recusa) (1138.8221ms)
+✔ o id de outra conta não é gravado nem lido (285.8142ms)
+✔ a música: a Api assina, o arquivo vai direto ao Cloudinary, e só um endereço desta conta é gravado (2296.3562ms)
 
-contas desta rodada: coreo-teste-mxe3kbv0-a@exemplo.test, coreo-teste-mxe3kbv0-b@exemplo.test (apagar: pnpm tsx --env-file=.env.local scripts/apagar-contas-de-teste.ts)
-✔ apagada em outro aparelho: gravar com base é recusado como "apagada", e não ressuscita sozinha (623.1849ms)
+contas desta rodada: coreo-teste-mxe48c8m-a@exemplo.test, coreo-teste-mxe48c8m-b@exemplo.test (apagar: pnpm tsx --env-file=.env.local scripts/apagar-contas-de-teste.ts)
+✔ apagada em outro aparelho: gravar com base é recusado como "apagada", e não ressuscita sozinha (576.2536ms)
 ℹ tests 9
 ℹ suites 0
 ℹ pass 9
@@ -16,4 +16,4 @@ contas desta rodada: coreo-teste-mxe3kbv0-a@exemplo.test, coreo-teste-mxe3kbv0-b
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 16991.5847
+ℹ duration_ms 8415.8743

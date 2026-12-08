@@ -123,9 +123,16 @@ test('a música: a Api assina, o arquivo vai direto ao Cloudinary, e só um ende
   const enviado = await fetch(url, { method: 'POST', body: f })
   const e = await enviado.json()
   assert.equal(enviado.status, 200, `o Cloudinary aceita o envio assinado: ${JSON.stringify(e).slice(0, 200)}`)
+  const antes = (await (await a.pedir('GET', `/coreografias/${id}`)).json()).mexidaEm
   const g = await a.pedir('PATCH', `/coreografias/${id}`, { musicaUrl: e.secure_url })
   assert.equal(g.status, 200)
-  assert.equal((await g.json()).musicaUrl, e.secure_url)
+  const gravada = await g.json()
+  assert.equal(gravada.musicaUrl, e.secure_url)
+  assert.equal(gravada.mexidaEm, antes, 'só o endereço da música não é versão nova (o outro aparelho não vê conflito)')
+  /* e quem tinha a versão de antes ainda grava em cima dela */
+  const depois = await a.pedir('PUT', `/coreografias/${id}`, { nome: 'Valsa', coreoJson: doc('Valsa', 8), mexidaEmBase: antes })
+  assert.equal(depois.status, 200)
+  m2 = (await depois.json()).mexidaEm
   const outra = await a.pedir('PATCH', `/coreografias/${id}`, { musicaUrl: 'https://exemplo.test/musica.mp3' })
   assert.equal(outra.status, 400, 'um endereço de fora não é gravado')
   /* a assinatura não serve para outra pasta: o Cloudinary recusa se um campo assinado muda */

@@ -160,9 +160,13 @@ export const coreografiasRoutes: FastifyPluginAsyncZod = async (app) => {
         return r.coreo
       }
 
+      /* SÓ O ENDEREÇO DA MÚSICA não é versão nova da coreografia: o documento não mudou (a música já estava nele, pelo
+         nome). Se a data andasse, o outro aparelho veria a coreografia "mudada em outro aparelho" e faria uma cópia sem
+         motivo. A data fica a de antes (o Prisma usa a data dada em vez de carimbar a de agora) */
+      const soMusica = Object.keys(dados).length > 0 && Object.keys(dados).every((k) => k === 'musicaUrl')
       const coreo = await prisma.coreografia.update({
         where: { id: req.params.id },
-        data: dados,
+        data: soMusica ? { ...dados, mexidaEm: existe.mexidaEm } : dados,
       })
       return coreo
     },
