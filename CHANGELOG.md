@@ -1,5 +1,21 @@
 # Changelog
 
+## [Não publicado] - migração do editor do Coreo, etapa 2
+
+### Added
+- `PUT /coreografias/:id` — cria ou atualiza com o id que o editor gerou no aparelho, conferindo a versão (`mexidaEmBase`, obrigatório: `null` quando ela nunca subiu). Repetir o mesmo envio não duplica. Recusa com `409` (`motivo`: `mudou`, `apagada` ou `id-em-uso`) e devolve a versão da conta
+- `POST /coreografias/:id/musica/assinatura` — assina o envio da música direto do navegador ao Cloudinary (pasta da professora, nome com o id da coreografia), sem passar o arquivo pela função da Vercel
+- `scripts/teste-da-guarda.mjs` — 9 testes contra a Api no ar (contas com prefixo `coreo-teste-`)
+- `scripts/apagar-contas-de-teste.ts` — apaga as contas `coreo-teste-*`, as coreografias e as músicas delas
+
+### Changed
+- `PATCH /coreografias/:id` aceita `mexidaEmBase` (opcional): com ele, a gravação em cima de versão velha é recusada com `409`. Sem ele, grava como antes. Aceita também `musicaUrl`, só da pasta da professora no Cloudinary
+- A conferência e a gravação são uma operação só no banco (`updateMany` com a data no `where`): dois aparelhos gravando ao mesmo tempo não passam os dois
+
+---
+
+# Changelog
+
 ## [0.2.3] - 2026-12-04
 
 ### Fixed

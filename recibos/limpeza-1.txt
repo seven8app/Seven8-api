@@ -1,0 +1,5 @@
+2 contas de teste (coreo-teste-*):
+  coreo-teste-mxe3kbv0-a@exemplo.test  0 coreografias
+  coreo-teste-mxe3kbv0-b@exemplo.test  0 coreografias
+  coreo-teste-mxe3kbv0-a@exemplo.test: 1 músicas apagadas no Cloudinary
+apagadas: 2 contas (e, em cascata, as coreografias e os tokens delas)
