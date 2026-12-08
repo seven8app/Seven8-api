@@ -1,0 +1,13 @@
+8 contas de teste (coreo-teste-*):
+  coreo-teste-1796698035-rota@exemplo.test  1 coreografias
+  coreo-teste-mxe40gbz-ponta@exemplo.test  2 coreografias
+  coreo-teste-mxe41g8b-ponta@exemplo.test  2 coreografias
+  coreo-teste-mxe45w9q-ponta@exemplo.test  2 coreografias
+  coreo-teste-mxe48c8m-a@exemplo.test  0 coreografias
+  coreo-teste-mxe48c8m-b@exemplo.test  0 coreografias
+  coreo-teste-mxe4oeqj-ponta@exemplo.test  2 coreografias
+  coreo-teste-mxe4pqb1-ponta@exemplo.test  2 coreografias
+  coreo-teste-mxe48c8m-a@exemplo.test: 1 músicas apagadas no Cloudinary
+  coreo-teste-mxe4oeqj-ponta@exemplo.test: 1 músicas apagadas no Cloudinary
+  coreo-teste-mxe4pqb1-ponta@exemplo.test: 1 músicas apagadas no Cloudinary
+apagadas: 8 contas (e, em cascata, as coreografias e os tokens delas)
