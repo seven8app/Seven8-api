@@ -1,0 +1,7 @@
+Limpeza depois da bateria completa da etapa 4 (08/dez/2026), pelo scripts/apagar-contas-de-teste.ts.
+
+Antes: 16 contas de teste (coreo-teste-*, todas @exemplo.test), das rodadas da conta e da entrada pelo site.
+Rodado com --apagar: "apagadas: 16 contas (e, em cascata, as coreografias e os tokens delas)".
+As músicas delas no Cloudinary saem pelo mesmo script (por prefixo seven8/musicas/<id>/); as linhas de cada
+conta não ficaram neste recibo porque a saída foi filtrada ao rodar (só o total ficou à vista).
+Depois: "0 contas de teste (coreo-teste-*)".
