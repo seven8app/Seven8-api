@@ -1,0 +1,11 @@
+Limpeza 5 (09/dez/2026): as contas dos testes da conta depois das perguntas 3 e 10 (Web 20c8fed).
+
+3 contas de teste (coreo-teste-*):
+  coreo-teste-mxg9pd8l-ponta@exemplo.test  2 coreografias
+  coreo-teste-mxg9qf7h-ana@exemplo.test  1 coreografias
+  coreo-teste-mxg9qf7h-bia@exemplo.test  0 coreografias
+  coreo-teste-mxg9pd8l-ponta@exemplo.test: 1 músicas apagadas no Cloudinary
+apagadas: 3 contas (e, em cascata, as coreografias e os tokens delas)
+
+Depois:
+0 contas de teste (coreo-teste-*):
