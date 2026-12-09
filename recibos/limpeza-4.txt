@@ -1,0 +1,65 @@
+Limpeza depois da etapa 5 (09/dez/2026), pelo scripts/apagar-contas-de-teste.ts.
+
+Antes: 50 contas de teste (coreo-teste-*, todas @exemplo.test): validadores, paridade, crítico de integração, ponte e bateria.
+
+  coreo-teste-fluxo-f5b-cora390@exemplo.test  1 coreografias
+  coreo-teste-paridade-mxejpffe@exemplo.test  1 coreografias
+  coreo-teste-paridade-mxejvq0q@exemplo.test  2 coreografias
+  coreo-teste-mxg1ofbi-ponta@exemplo.test  2 coreografias
+  coreo-teste-fluxo-f5f-gal390@exemplo.test  2 coreografias
+  coreo-teste-fluxo-f5a-ana360@exemplo.test  1 coreografias
+  coreo-teste-mxeq3x1w-ponte@exemplo.test  2 coreografias
+  coreo-teste-ui-b1@exemplo.test  14 coreografias
+  coreo-teste-paridade-mxejv5mg@exemplo.test  1 coreografias
+  coreo-teste-fluxo-f5e-fia390@exemplo.test  2 coreografias
+  coreo-teste-paridade-mxejsszt@exemplo.test  4 coreografias
+  coreo-teste-paridade-mxejuhbo@exemplo.test  1 coreografias
+  coreo-teste-fluxo-f5g-fia360@exemplo.test  2 coreografias
+  coreo-teste-fluxo-f6a-hel390@exemplo.test  1 coreografias
+  coreo-teste-motion-mxej9xt8@exemplo.test  1 coreografias
+  coreo-teste-computador-a1@exemplo.test  3 coreografias
+  coreo-teste-fluxo-f5c-eva390@exemplo.test  1 coreografias
+  coreo-teste-ui-a1@exemplo.test  11 coreografias
+  coreo-teste-mxek70ni-ana@exemplo.test  1 coreografias
+  coreo-teste-critico-1796791188@exemplo.test  2 coreografias
+  coreo-teste-mxek7w3v-ponta@exemplo.test  2 coreografias
+  coreo-teste-mxg1pio9-ana@exemplo.test  1 coreografias
+  coreo-teste-fluxo-f5a-bia360@exemplo.test  1 coreografias
+  coreo-teste-fluxo-f5a-ana390@exemplo.test  1 coreografias
+  coreo-teste-fluxo-f6b-hel360@exemplo.test  1 coreografias
+  coreo-teste-fluxo-f6c-jo390@exemplo.test  1 coreografias
+  coreo-teste-fluxo-f5a-bia390@exemplo.test  1 coreografias
+  coreo-teste-mxeylyj3-ponta@exemplo.test  2 coreografias
+  coreo-teste-mxeyn311-ana@exemplo.test  1 coreografias
+  coreo-teste-computador-a2@exemplo.test  2 coreografias
+  coreo-teste-fluxo-f5d-fia390@exemplo.test  1 coreografias
+  coreo-teste-motion-mxej68xl@exemplo.test  0 coreografias
+  coreo-teste-motion-mxeka2dv@exemplo.test  0 coreografias
+  coreo-teste-motion-mxekauqk@exemplo.test  0 coreografias
+  coreo-teste-mxg1pio9-bia@exemplo.test  0 coreografias
+  coreo-teste-fluxo-f6a-ivo390@exemplo.test  0 coreografias
+  coreo-teste-fluxo-f5b-dani390@exemplo.test  0 coreografias
+  coreo-teste-mxek70ni-bia@exemplo.test  0 coreografias
+  coreo-teste-motion-mxekbnc2@exemplo.test  0 coreografias
+  coreo-teste-mxeyn311-bia@exemplo.test  0 coreografias
+  coreo-teste-paridade-mxejylt1@exemplo.test  0 coreografias
+  coreo-teste-fluxo-f6b-ivo360@exemplo.test  0 coreografias
+  coreo-teste-mxeq1cq0-ponte@exemplo.test  0 coreografias
+  coreo-teste-motion-mxekagt4@exemplo.test  0 coreografias
+  coreo-teste-motion-mxekb93h@exemplo.test  0 coreografias
+  coreo-teste-ui-a2@exemplo.test  0 coreografias
+  coreo-teste-motion-mxejacne@exemplo.test  0 coreografias
+  coreo-teste-motion-mxeja5fb@exemplo.test  0 coreografias
+  coreo-teste-fluxo-mxej4fce-ana390@exemplo.test  0 coreografias
+  coreo-teste-paridade-mxejy1dh@exemplo.test  0 coreografias
+
+Rodado com --apagar:
+  coreo-teste-fluxo-f5b-cora390@exemplo.test: 1 músicas apagadas no Cloudinary
+  coreo-teste-mxg1ofbi-ponta@exemplo.test: 1 músicas apagadas no Cloudinary
+  coreo-teste-mxeq3x1w-ponte@exemplo.test: 1 músicas apagadas no Cloudinary
+  coreo-teste-critico-1796791188@exemplo.test: 3 músicas apagadas no Cloudinary
+  coreo-teste-mxek7w3v-ponta@exemplo.test: 1 músicas apagadas no Cloudinary
+  coreo-teste-mxeylyj3-ponta@exemplo.test: 1 músicas apagadas no Cloudinary
+apagadas: 50 contas (e, em cascata, as coreografias e os tokens delas)
+
+Depois: "0 contas de teste (coreo-teste-*)".
